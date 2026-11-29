@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="156" viewBox="0 0 960 156" role="img" aria-labelledby="title desc">
+  <title id="title">Etaernal</title>
+  <desc id="desc">Railway intelligence card with a cyan route diagram showing track switches and five station stops.</desc>
+  <defs>
+    <linearGradient id="panel" x2="1" y2="0" gradientUnits="objectBoundingBox">
+      <stop stop-color="#0c111c"/><stop offset="1" stop-color="#102827"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M0 0h24M0 0v24" fill="none" stroke="#52f4d1" stroke-opacity=".15"/>
+    </pattern>
+    <clipPath id="edge"><path d="M17 1H943L959 17V139L943 155H17L1 139V17Z"/></clipPath>
+  </defs>
+  <path d="M17 1H943L959 17V139L943 155H17L1 139V17Z" fill="url(#panel)" stroke="#2b364c" stroke-width="2"/>
+  <g clip-path="url(#edge)">
+    <path d="M573 0h387v156H553l28-28V28L553 0z" fill="url(#grid)"/>
+    <path d="M574 0l25 25v106l-25 25M587 0l25 25v106l-25 25" fill="none" stroke="#52f4d1" stroke-opacity=".17"/>
+  </g>
+  <path d="M2 41V17L17 2H43M917 154h25l16-16v-24" fill="none" stroke="#52f4d1" stroke-width="3"/>
+  <path d="M31 99h13v26H31z" fill="#52f4d1"/>
+  <text x="59" y="80" fill="#eef5fa" font-family="Arial, 'Liberation Sans', sans-serif" font-size="64" font-weight="800" letter-spacing="1">ETAERNAL</text>
+  <text x="60" y="122" fill="#a8eddc" font-family="Consolas, 'Liberation Mono', monospace" font-size="30" letter-spacing=".8">Railway intelligence</text>
+  <g fill="none" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M637 105h48l40-40h167M635 54h66l26 26h44l45 45h77M733 65l27-27h112" stroke="#52f4d1" stroke-opacity=".31" stroke-width="3"/>
+    <path d="M637 105h48l40-40h167" stroke="#52f4d1" stroke-width="5"/>
+    <path d="M641 115h48l40-40h163" stroke="#52f4d1" stroke-opacity=".39" stroke-width="1" stroke-dasharray="3 8"/>
+    <path d="M824 117h69" stroke="#52f4d1" stroke-opacity=".32" stroke-width="2" stroke-dasharray="3 7"/>
+  </g>
+  <g fill="#0c111c" stroke="#52f4d1" stroke-width="3">
+    <path d="M630 98h14v14h-14zM718 58h14v14h-14zM797 58h14v14h-14zM885 58h14v14h-14z"/>
+    <path d="M678 98h14v14h-14z" fill="#52f4d1"/>
+  </g>
+  <path d="M770 29h6v6h-6zM815 29h6v6h-6zM890 34h6v6h-6zM916 93h6v6h-6zM654 36h5v5h-5z" fill="#99f5e0" opacity=".64"/>
+</svg>

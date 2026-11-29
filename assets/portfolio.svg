@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="156" viewBox="0 0 960 156" role="img" aria-labelledby="title desc">
+  <title id="title">VivekOS</title>
+  <desc id="desc">Interactive portfolio card with an amber pixel desktop, two overlapping windows, and an arcade star sprite.</desc>
+  <defs>
+    <linearGradient id="panel" x2="1" y2="0" gradientUnits="objectBoundingBox">
+      <stop stop-color="#0c111c"/><stop offset="1" stop-color="#34261d"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M0 0h24M0 0v24" fill="none" stroke="#ffbc6b" stroke-opacity=".15"/>
+    </pattern>
+    <clipPath id="edge"><path d="M17 1H943L959 17V139L943 155H17L1 139V17Z"/></clipPath>
+  </defs>
+  <path d="M17 1H943L959 17V139L943 155H17L1 139V17Z" fill="url(#panel)" stroke="#2b364c" stroke-width="2"/>
+  <g clip-path="url(#edge)">
+    <path d="M573 0h387v156H553l28-28V28L553 0z" fill="url(#grid)"/>
+    <path d="M574 0l25 25v106l-25 25M587 0l25 25v106l-25 25" fill="none" stroke="#ffbc6b" stroke-opacity=".17"/>
+  </g>
+  <path d="M2 41V17L17 2H43M917 154h25l16-16v-24" fill="none" stroke="#ffbc6b" stroke-width="3"/>
+  <path d="M31 99h13v26H31z" fill="#ffbc6b"/>
+  <text x="59" y="80" fill="#eef5fa" font-family="Arial, 'Liberation Sans', sans-serif" font-size="64" font-weight="800" letter-spacing="1">VIVEKOS</text>
+  <text x="60" y="122" fill="#f7d3aa" font-family="Consolas, 'Liberation Mono', monospace" font-size="30" letter-spacing=".8">Interactive portfolio</text>
+  <g fill="#151720" stroke="#ffbc6b" stroke-width="3">
+    <path d="M683 27h189v12h12v92H671V39h12z"/>
+    <path d="M699 43h154v68H699z" fill="#39291f"/>
+    <path d="M732 57h142v65H732z"/>
+    <path d="M732 69h142M699 54h154" fill="none"/>
+  </g>
+  <path d="M742 62h3v3h-3zm7 0h3v3h-3zm7 0h3v3h-3zm-50-15h3v3h-3z" fill="#ffbc6b"/>
+  <path d="M802 77h7v9h9v7h-9v9h-7v-9h-9v-7h9z" fill="#ffbc6b"/>
+  <path d="M764 101h9v7h-9zm76-18h6v6h-6zM780 87h5v5h-5zM842 104h8v5h-8zM643 47h6v6h-6zM903 89h7v7h-7zM895 42h7v7h-7z" fill="#ffbc6b" opacity=".68"/>
+  <path d="M722 131v9h110v-9" fill="none" stroke="#ffbc6b" stroke-opacity=".65" stroke-width="2"/>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="156" viewBox="0 0 960 156" role="img" aria-labelledby="title desc">
+  <title id="title">CHAKRAVYUH</title>
+  <desc id="desc">Decision-making trainer card with an orchid contour map and a dotted coordination path.</desc>
+  <defs>
+    <linearGradient id="panel" x2="1" y2="0" gradientUnits="objectBoundingBox">
+      <stop stop-color="#0c111c"/><stop offset="1" stop-color="#211d38"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M0 0h24M0 0v24" fill="none" stroke="#c1a9ff" stroke-opacity=".15"/>
+    </pattern>
+    <clipPath id="edge"><path d="M17 1H943L959 17V139L943 155H17L1 139V17Z"/></clipPath>
+  </defs>
+  <path d="M17 1H943L959 17V139L943 155H17L1 139V17Z" fill="url(#panel)" stroke="#2b364c" stroke-width="2"/>
+  <g clip-path="url(#edge)">
+    <path d="M573 0h387v156H553l28-28V28L553 0z" fill="url(#grid)"/>
+    <path d="M574 0l25 25v106l-25 25M587 0l25 25v106l-25 25" fill="none" stroke="#c1a9ff" stroke-opacity=".17"/>
+  </g>
+  <path d="M2 41V17L17 2H43M917 154h25l16-16v-24" fill="none" stroke="#c1a9ff" stroke-width="3"/>
+  <path d="M31 99h13v26H31z" fill="#c1a9ff"/>
+  <text x="59" y="80" fill="#eef5fa" font-family="Arial, 'Liberation Sans', sans-serif" font-size="64" font-weight="800" letter-spacing="1">CHAKRAVYUH</text>
+  <text x="60" y="122" fill="#d9ccfa" font-family="Consolas, 'Liberation Mono', monospace" font-size="30" letter-spacing=".8">Decision-making trainer</text>
+  <g fill="none" stroke="#c1a9ff" stroke-width="2" stroke-opacity=".46">
+    <path d="M650 84l18-29 39-10 27-22h55l27 19 25 2 51 33 18 23-24 25-51 9-37-13-44 12-38-20-44-6z"/>
+    <path d="M671 83l13-18 33-8 23-19 44-1 30 20 23 3 45 26 9 14-13 14-43 7-39-13-43 13-34-20-36-4z"/>
+    <path d="M700 83l27-10 22-19h30l31 20 19 1 34 21-32 12-35-13-43 13-29-17z"/>
+    <path d="M635 66l19-24 47-13 22-20h68m41 0 14 15 36 3 48 38M624 98l32 27 48 6 30 16h17m78 0 64-10 36-24"/>
+  </g>
+  <path d="M649 108h50l62-34h42l78-33" fill="none" stroke="#c1a9ff" stroke-linecap="square" stroke-width="4" stroke-dasharray="10 7"/>
+  <g fill="#0c111c" stroke="#c1a9ff" stroke-width="3">
+    <path d="M649 99l9 9-9 9-9-9zM781 65l9 9-9 9-9-9zM881 32l9 9-9 9-9-9z"/>
+    <path d="M781 60v-9m0 38v9m-14-24h-9m37 0h9" stroke-width="2"/>
+  </g>
+  <path d="M704 19h5v5h-5zM852 76h5v5h-5zM908 52h5v5h-5zM666 136h5v5h-5z" fill="#c1a9ff" opacity=".69"/>
+</svg>

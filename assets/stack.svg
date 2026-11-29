@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="258" viewBox="0 0 960 258" role="img" aria-labelledby="title desc">
+  <title id="title">Tools used in the featured projects</title>
+  <desc id="desc">Four original terminal glyphs for web, API, mobile, and data: Next.js, React, TypeScript, Python, FastAPI, Flutter, Dart, and Firebase.</desc>
+  <path d="M17 1H943L959 17V241L943 257H17L1 241V17Z" fill="#0c111c" stroke="#2b364c" stroke-width="2"/>
+  <path d="M2 41V17L17 2H43M917 256h25l16-16v-24" fill="none" stroke="#52f4d1" stroke-width="3"/>
+  <path d="M479 18v222M19 129h922" stroke="#2b364c" stroke-width="2"/>
+  <g transform="translate(26 24)">
+    <path d="M10 0h65l10 10v64L75 85H0V10z" fill="#112825" stroke="#52f4d1" stroke-width="2"/>
+    <path d="M16 23h53v39H16zm0 11h53m-45-6h3m5 0h3m-8 19 7 6-7 6m15-6h13" fill="none" stroke="#52f4d1" stroke-width="3" stroke-linecap="square"/>
+    <text x="100" y="37" fill="#eef5fa" font-family="Arial, 'Liberation Sans', sans-serif" font-size="34" font-weight="700">Web</text>
+    <text x="101" y="70" fill="#a8eddc" font-family="Consolas, 'Liberation Mono', monospace" font-size="27">Next.js / React / TS</text>
+  </g>
+  <g transform="translate(504 24)">
+    <path d="M10 0h65l10 10v64L75 85H0V10z" fill="#211d38" stroke="#c1a9ff" stroke-width="2"/>
+    <path d="M31 21h-8v15l-6 7 6 7v15h8m22-44h8v15l6 7-6 7v15h-8M38 43h9m-4-5v10" fill="none" stroke="#c1a9ff" stroke-width="4" stroke-linecap="square"/>
+    <text x="100" y="37" fill="#eef5fa" font-family="Arial, 'Liberation Sans', sans-serif" font-size="34" font-weight="700">API</text>
+    <text x="101" y="70" fill="#d9ccfa" font-family="Consolas, 'Liberation Mono', monospace" font-size="27">Python / FastAPI</text>
+  </g>
+  <g transform="translate(26 149)">
+    <path d="M10 0h65l10 10v64L75 85H0V10z" fill="#34261d" stroke="#ffbc6b" stroke-width="2"/>
+    <path d="M28 15h29l4 4v47l-4 4H28l-4-4V19zm9 8h12m-14 20 5 5 10-12M40 62h6" fill="none" stroke="#ffbc6b" stroke-width="3" stroke-linecap="square"/>
+    <text x="100" y="37" fill="#eef5fa" font-family="Arial, 'Liberation Sans', sans-serif" font-size="34" font-weight="700">Mobile</text>
+    <text x="101" y="70" fill="#f7d3aa" font-family="Consolas, 'Liberation Mono', monospace" font-size="27">Flutter / Dart</text>
+  </g>
+  <g transform="translate(504 149)">
+    <path d="M10 0h65l10 10v64L75 85H0V10z" fill="#112825" stroke="#52f4d1" stroke-width="2"/>
+    <path d="M19 30v26c0 6 10 11 23 11s23-5 23-11V30m-46 13c0 6 10 11 23 11s23-5 23-11" fill="none" stroke="#52f4d1" stroke-width="3"/>
+    <ellipse cx="42" cy="30" rx="23" ry="11" fill="#112825" stroke="#52f4d1" stroke-width="3"/>
+    <text x="100" y="37" fill="#eef5fa" font-family="Arial, 'Liberation Sans', sans-serif" font-size="34" font-weight="700">Data &amp; auth</text>
+    <text x="101" y="70" fill="#a8eddc" font-family="Consolas, 'Liberation Mono', monospace" font-size="27">Firebase</text>
+  </g>
+</svg>
