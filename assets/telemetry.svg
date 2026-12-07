@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="358" viewBox="0 0 960 358" role="img" aria-labelledby="title desc">
   <title id="title">Contribution scan</title>
-  <desc id="desc">GitHub's visitor-visible graph from 2026-09-13 through 2026-12-05, with 31 active days out of 84. Brighter cells mean a higher activity level.</desc>
+  <desc id="desc">GitHub's visitor-visible graph from 2026-09-14 through 2026-12-06, with 31 active days out of 84. Brighter cells mean a higher activity level.</desc>
   <style>
     .label { font: 700 17px ui-monospace, monospace; letter-spacing: 2px }
     .mono { font: 16px ui-monospace, monospace }
@@ -15,12 +15,11 @@
   <rect x="1" y="1" width="958" height="356" rx="18" fill="#0c111c" stroke="#2b364c" stroke-width="2"/>
   <path d="M41 56h12m-6-6v12" stroke="#ffbc6b" stroke-width="2"/>
   <text x="66" y="62" fill="#eef5fa" font-family="system-ui, sans-serif" font-size="32" font-weight="800">Contribution scan</text>
-  <text x="66" y="88" class="mono" fill="#a2b1ca">2026-09-13 / 2026-12-05 UTC</text>
+  <text x="66" y="88" class="mono" fill="#a2b1ca">2026-09-14 / 2026-12-06 UTC</text>
   <path d="M660 98v223m-625-224h890" fill="none" stroke="#2b364c"/>
   <g class="mono" fill="#a2b1ca"><text x="66" y="119">SEP</text><text x="154" y="119">OCT</text><text x="374" y="119">NOV</text><text x="550" y="119">DEC</text></g>
   <g class="mono" fill="#a2b1ca"><text x="34" y="175">M</text><text x="34" y="229">W</text><text x="34" y="283">F</text></g>
   <g>
-    <rect x="66" y="133" width="36" height="20" rx="3" fill="#162134"><title>2026-09-13 · 0 contributions</title></rect>
     <rect x="66" y="160" width="36" height="20" rx="3" fill="#162134"><title>2026-09-14 · 0 contributions</title></rect>
     <rect x="66" y="187" width="36" height="20" rx="3" fill="#162134"><title>2026-09-15 · 0 contributions</title></rect>
     <rect x="66" y="214" width="36" height="20" rx="3" fill="#162134"><title>2026-09-16 · 0 contributions</title></rect>
@@ -104,6 +103,7 @@
     <rect x="550" y="241" width="36" height="20" rx="3" fill="#162134"><title>2026-12-03 · 0 contributions</title></rect>
     <rect x="550" y="268" width="36" height="20" rx="3" fill="#162134"><title>2026-12-04 · 0 contributions</title></rect>
     <rect x="550" y="295" width="36" height="20" rx="3" fill="#162134"><title>2026-12-05 · 0 contributions</title></rect>
+    <rect x="594" y="133" width="36" height="20" rx="3" fill="#162134"><title>2026-12-06 · 0 contributions</title></rect>
   </g>
   <path class="sweep" d="M60 128v191" fill="none" stroke="#eef5fa" stroke-width="2"/>
   <text x="696" y="138" fill="#ffbc6b" class="label">ACTIVE DAYS</text>
