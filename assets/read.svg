@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="140" viewBox="0 0 360 140" role="img" aria-labelledby="title">
+  <title id="title">Read the quiet edition of Vivek’s portfolio</title>
+  <style>
+    .sky { fill: #fcf0d9 }
+    .ink { fill: #412d2b; color: #412d2b }
+    @media (prefers-color-scheme: dark) {
+      .sky { fill: #322733 }
+      .ink { fill: #fff8ed; color: #fff8ed }
+    }
+  </style>
+  <defs>
+    <clipPath id="edge"><rect width="360" height="140" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#edge)">
+    <rect class="sky" width="360" height="140"/>
+    <g class="ink">
+      <text x="24" y="43" font-family="Arial, sans-serif" font-weight="700" font-size="23" letter-spacing="2">1D</text>
+      <path d="M69 41l14-14M71 27h12v12" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="21" y="100" font-family="Georgia, 'Times New Roman', serif" font-size="58" letter-spacing="-2">Read</text>
+    </g>
+    <path fill="#e9aa70" opacity=".4" d="M0 129l32-8 40 8 41-5 21 3 49-19 19 5 29-20 26 8 23-13 29 11 51-25v66H0Z"/>
+    <path fill="#de8055" opacity=".64" d="M0 139l42-8 47 2 53-10 36 3 37-9 46-3 26-7 16 3 32-15 25 3v42H0Z"/>
+    <circle cx="278" cy="60" r="44" fill="#f49a5e"/>
+    <path d="M192 43q6-2 13 4 3-8 11-9m-3-14q8-1 15 5 4-9 15-11" stroke="currentColor" class="ink" fill-opacity="0" stroke-width="2.5" stroke-linecap="round"/>
+    <g stroke="#382c40" stroke-linejoin="round" stroke-width="3">
+      <path fill="#be513d" d="M188 66l57 4 15 13 20-11 53-6 5 51h-56l-14 6h-16l-16-6h-53Z"/>
+      <path fill="#ebcca4" d="M194 58q32 0 66 19 33-21 67-19l4 52q-37-5-71 8-34-13-71-8Z"/>
+      <path fill="#fffbec" d="M200 50q31-2 60 25v41q-28-23-65-14Z"/>
+      <path fill="#fff5d9" d="M260 75q26-28 61-25l5 52q-36-9-66 14Z"/>
+      <path fill="#f7d8a9" d="M260 75q11-23 37-34l9 45q-27 4-46 30Z"/>
+      <path fill="#fff9e9" d="M260 75q-3-23-25-37l-9 43q23 10 34 35Z"/>
+    </g>
+    <path d="M208 63l15 3m-16 7 14 3m-15 8 14 2m88-17 6-1m-4 11 6-1" fill="none" stroke="#ae7759" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M281 100l13-4 3 29-8-4-6 7Z" fill="#bd432b"/>
+  </g>
+</svg>

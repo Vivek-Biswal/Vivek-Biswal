@@ -1,4 +1,4 @@
-"""Exercise the profile's parser, feed filtering and failure behavior offline."""
+"""Exercise the profile calendar, landscape and refresh behavior offline."""
 
 import importlib.util
 import tempfile
@@ -67,6 +67,16 @@ class ProfileTests(unittest.TestCase):
                     before = original.find(path).get("d")
                     after = updated.find(path).get("d")
                     self.assertEqual(before != after, index == ridge)
+
+    def test_train_windows_represent_weeks_across_carriages_without_tooltips(self):
+        calendar = profile.calendar_window(calendar_html(tip=False), NOW.date())
+        for index in (0, 27, 28, 55):
+            calendar[index] = (calendar[index][0], 1, None)
+        landscape = ET.fromstring(profile.render_chart(calendar))
+        windows = landscape.find(".//*[@id='windows']")
+        self.assertEqual(len(windows), 12)
+        lit = [index for index, window in enumerate(windows) if window.get("fill") == "#ffcc60"]
+        self.assertEqual(lit, [0, 3, 4, 7, 11])
 
     def test_partial_counts_do_not_imply_a_total(self):
         calendar = profile.calendar_window(calendar_html(tip=False), NOW.date())

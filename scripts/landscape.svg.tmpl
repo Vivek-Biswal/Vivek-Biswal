@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="246" viewBox="0 0 1080 246" role="img" aria-labelledby="title desc">
   <title id="title">Vivek Biswal — Software developer</title>
-  <desc id="desc">A passenger train crosses a viaduct. Three mountain ridges trace daily GitHub activity from $first to $last, oldest in the distance.</desc>
+  <desc id="desc">A passenger train crosses a viaduct. Three mountain ridges trace daily GitHub activity from $first to $last, oldest in the distance. Each lit carriage window marks a week with contributions.</desc>
   <style>
     .sky { stop-color: #e6eff8 }
     .haze { stop-color: #fff3dd }
@@ -15,7 +15,13 @@
     .night { display: none }
     .train { animation: arrive 4.8s cubic-bezier(.28,.52,.52,1) }
     @keyframes arrive { from { transform: translateX(-300px) } to { transform: translateX(0) } }
-    @media (prefers-reduced-motion: reduce) { .train { animation: none } }
+    .meteor { opacity: 0; animation: streak 1.3s ease-out 1.6s }
+    @keyframes streak {
+      0% { opacity: 0; transform: translate(65px,-20px) }
+      28% { opacity: .95 }
+      100% { opacity: 0; transform: translate(-85px,30px) }
+    }
+    @media (prefers-reduced-motion: reduce) { .train, .meteor { animation: none } }
     @media (prefers-color-scheme: dark) {
       .sky { stop-color: #101c36 }
       .haze { stop-color: #40567e }
@@ -51,7 +57,6 @@
     <g id="carriage">
       <rect width="42" height="11" fill="#fff5d7" rx="2"/>
       <path d="M0 8h42v3H0Z" fill="#e36540"/>
-      <path stroke="#192c41" stroke-width="3" stroke-dasharray="4 2" d="M4 4.5h34"/>
       <path d="M1 12h42" stroke="#102842" stroke-width="2"/>
     </g>
   </defs>
@@ -59,6 +64,7 @@
     <rect width="1080" height="246" fill="url(#sky)"/>
     <circle class="sun" cx="776" cy="87" r="47"/>
     <g class="night" fill="#ffeac8">
+      <path class="meteor" d="M583 48l72-23-71 26q-5 0-1-3Z"/>
       <circle cx="520" cy="77" r="1.6"/><circle cx="608" cy="29" r="1.1"/>
       <circle cx="667" cy="74" r="1.2"/><circle cx="863" cy="50" r="1.6"/>
       <circle cx="977" cy="23" r="1.5"/><circle cx="720" cy="19" r="1.3"/>
@@ -93,6 +99,9 @@
             <use xlink:href="#carriage"/>
             <use xlink:href="#carriage" x="44"/>
             <use xlink:href="#carriage" x="88"/>
+            <g id="windows" stroke="#192c41" stroke-width=".9">
+              $windows
+            </g>
             <path d="M132 11V2q0-2 3-2h25q10 0 17 11Z" fill="#fff5d7"/>
             <path d="M132 8h42l3 3h-45Z" fill="#e36540"/>
             <path d="M159 2h8l5 4h-12Z" fill="#152d43"/>

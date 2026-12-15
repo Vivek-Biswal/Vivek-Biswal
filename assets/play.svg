@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="140" viewBox="0 0 360 140" role="img" aria-labelledby="title">
+  <title id="title">Play in VivekOS, a pixel desktop with a seven-game arcade</title>
+  <style>
+    .sky { fill: #ebe5fb }
+    .ink { fill: #382856; color: #382856 }
+    @media (prefers-color-scheme: dark) {
+      .sky { fill: #2a2346 }
+      .ink { fill: #fff8ed; color: #fff8ed }
+    }
+  </style>
+  <defs>
+    <clipPath id="edge"><rect width="360" height="140" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#edge)">
+    <rect class="sky" width="360" height="140"/>
+    <g class="ink">
+      <text x="24" y="43" font-family="Arial, sans-serif" font-weight="700" font-size="23" letter-spacing="2">3D</text>
+      <path d="M69 41l14-14M71 27h12v12" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="21" y="100" font-family="Georgia, 'Times New Roman', serif" font-size="58" letter-spacing="-2">Play</text>
+    </g>
+    <path fill="#b596d5" opacity=".4" d="M0 129l32-8 40 8 41-5 21 3 49-19 19 5 29-20 26 8 23-13 29 11 51-25v66H0Z"/>
+    <path fill="#8763af" opacity=".64" d="M0 139l42-8 47 2 53-10 36 3 37-9 46-3 26-7 16 3 32-15 25 3v42H0Z"/>
+    <circle cx="265" cy="73" r="56" fill="#b799de"/>
+    <path fill="#e78378" d="M182 44h6v-6h6v6h6v6h-6v6h-6v-6h-6Zm144 43h6v-6h6v6h6v6h-6v6h-6v-6h-6Z"/>
+    <path fill="#8f74cb" d="M205 19h7v7h-7zm-8 77h7v7h-7zm132-66h7v7h-7z"/>
+    <g stroke="#271e42" stroke-width="4" stroke-linejoin="round">
+      <path fill="#74539a" d="M215 22h95l12 9v53l-12 18h-93Z"/>
+      <rect x="214" y="21" width="94" height="77" rx="9" fill="#f6d9bb"/>
+      <rect x="223" y="30" width="76" height="54" rx="5" fill="#282344"/>
+      <path fill="#9175c4" d="M214 94h94l15 17v13H200v-13Z"/>
+      <path fill="#f3bd9e" d="M214 94h94l15 17H200Z"/>
+      <path d="M230 103V83"/>
+      <circle cx="230" cy="81" r="8" fill="#eb655c"/>
+    </g>
+    <path fill="#ff8e7c" d="M246 45h6v-5h9v5h5v-5h9v5h6v14h-5v5h-5v5h-5v5h-5v-5h-5v-5h-5v-5h-5Z"/>
+    <path fill="#fff4d2" d="M252 47h6v5h-6Z"/>
+    <path stroke="#473155" stroke-width="6" d="M269 103h11m5 0h11"/>
+    <path stroke="#ec6f60" stroke-width="4" d="M269 101h11m5 0h11"/>
+  </g>
+</svg>

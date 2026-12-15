@@ -131,6 +131,19 @@ def ridge_path(heights, days):
     return " ".join(points)
 
 
+def train_windows(calendar):
+    """Light one window per active week, from the rear carriage to the front."""
+    windows = []
+    for week in range(DAYS // 7):
+        start = week * 7
+        active = any(level for _, level, _ in calendar[start:start + 7])
+        carriage, window = divmod(week, 4)
+        x = 44 * carriage + 4 + 9 * window
+        color = "#ffcc60" if active else "#192c41"
+        windows.append(f'<rect x="{x}" y="2" width="7" height="5" rx="1" fill="{color}"/>')
+    return "\n              ".join(windows)
+
+
 def render_chart(calendar):
     ridges = {}
     for index, heights in enumerate(RIDGES):
@@ -138,7 +151,7 @@ def render_chart(calendar):
         days = calendar[start:start + len(heights)]
         ridges[f"ridge{index}"] = ridge_path(heights, days)
     return Template(TEMPLATE.read_text(encoding="utf-8")).substitute(
-        first=calendar[0][0], last=calendar[-1][0], **ridges
+        first=calendar[0][0], last=calendar[-1][0], windows=train_windows(calendar), **ridges
     )
 
 

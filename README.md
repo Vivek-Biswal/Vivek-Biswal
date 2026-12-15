@@ -10,15 +10,25 @@ I build web and mobile apps with **TypeScript**, **Python**, and **Flutter**.
 
 **[SportAssess](https://github.com/Vivek-Biswal/SportAssess/tree/main/sportscv/app/assessments)** counts push-ups from video and [estimates jump height](https://github.com/Vivek-Biswal/SportAssess/blob/main/sportscv/app/assessments/vertical_jump.py#L284-L296) by timing the gap between takeoff and landing.
 
-**[VivekOS](https://vivekbiswal.vercel.app/3d/)** is the playable version of my portfolio. Explore a pixel desktop, walk into the studio, and try one of [seven arcade games](https://github.com/Vivek-Biswal/portfolio/blob/main/src/two/arcade-world.js#L2-L10).
+**[Chakravyuh](https://github.com/Vivek-Biswal/tactical-sim)** lets teams run a simulation together, then [review what each person knew](https://github.com/Vivek-Biswal/tactical-sim/blob/main/docs/aar.md#recorded-context) when they made a decision.
+
+### One portfolio, three ways in
+
+<p align="center">
+  <a href="https://vivekbiswal.vercel.app/"><img src="./assets/read.svg" width="32%" alt="Read the quiet edition"></a>
+  <a href="https://vivekbiswal.vercel.app/2d/"><img src="./assets/scroll.svg" width="32%" alt="Scroll through the motion edition"></a>
+  <a href="https://vivekbiswal.vercel.app/3d/"><img src="./assets/play.svg" width="32%" alt="Play in VivekOS, a pixel desktop with seven arcade games"></a>
+</p>
 
 <details>
-<summary>How the mountains change each day</summary>
+<summary>How to read the mountains and train windows</summary>
 
-I use [Python and GitHub Actions](https://github.com/Vivek-Biswal/Vivek-Biswal/blob/main/scripts/refresh-profile.py) to turn 12 weeks of contributions into three mountain ridges. Each ridge covers four weeks, with the oldest in the distance. Busier days lift the peaks higher.
+Every day a [Python script](https://github.com/Vivek-Biswal/Vivek-Biswal/blob/main/scripts/refresh-profile.py) redraws the landscape from my last 12 weeks on GitHub. Each ridge covers four weeks, with the oldest in the distance. Busier days lift the peaks higher.
+
+The train carries the same 12 weeks, one per window. Gold means I contributed that week. The newest week sits closest to the engine.
 
 <!-- telemetry:start -->
-21 Sep 2026 – 13 Dec 2026 UTC · **123 contributions** · **30 active days**
+22 Sep 2026 – 14 Dec 2026 UTC · **127 contributions** · **30 active days**
 
 <!-- telemetry:end -->
 

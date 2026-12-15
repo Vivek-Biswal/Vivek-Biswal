@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="140" viewBox="0 0 360 140" role="img" aria-labelledby="title">
+  <title id="title">Scroll through Vivek’s motion portfolio</title>
+  <style>
+    .sky { fill: #ddecf7 }
+    .ink { fill: #173b58; color: #173b58 }
+    @media (prefers-color-scheme: dark) {
+      .sky { fill: #172e49 }
+      .ink { fill: #fff8ed; color: #fff8ed }
+    }
+  </style>
+  <defs>
+    <clipPath id="edge"><rect width="360" height="140" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#edge)">
+    <rect class="sky" width="360" height="140"/>
+    <g class="ink">
+      <text x="24" y="43" font-family="Arial, sans-serif" font-weight="700" font-size="23" letter-spacing="2">2D</text>
+      <path d="M69 41l14-14M71 27h12v12" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="21" y="100" font-family="Georgia, 'Times New Roman', serif" font-size="58" letter-spacing="-2">Scroll</text>
+    </g>
+    <path fill="#82b3d1" opacity=".4" d="M0 129l32-8 40 8 41-5 21 3 49-19 19 5 29-20 26 8 23-13 29 11 51-25v66H0Z"/>
+    <path fill="#528cb3" opacity=".64" d="M0 139l42-8 47 2 53-10 36 3 37-9 46-3 26-7 16 3 32-15 25 3v42H0Z"/>
+    <g transform="rotate(-24 263 70)">
+      <ellipse cx="263" cy="70" rx="93" ry="32" stroke="#6898bb" stroke-width="1.8" fill="none"/>
+      <ellipse cx="263" cy="70" rx="82" ry="22" stroke="#5282b2" stroke-width="3" fill="none"/>
+      <circle cx="263" cy="70" r="49" fill="#3668a8"/>
+      <path d="M218 51a49 49 0 0 1 94 16q-27 9-56 2t-38-18Z" fill="#6ea7d8"/>
+      <path d="M221 44a49 49 0 0 1 82-3q-32-7-45 0t-37 3Z" fill="#a6d1ed"/>
+      <path d="M218 84q29 12 90 1a48 48 0 0 1-90-1Z" fill="#274d82"/>
+      <path d="M181 70a82 22 0 0 0 164 0" stroke="#ffebc2" fill="none" stroke-width="5"/>
+      <path d="M170 70a93 32 0 0 0 186 0" stroke="#739cc4" fill="none" stroke-width="2.5"/>
+      <circle cx="324" cy="91" r="9" fill="#f68b55" stroke="#ffedd4" stroke-width="2"/>
+    </g>
+    <path d="M196 30l3 9 9 3-9 3-3 9-3-9-9-3 9-3Zm128 50 2 6 6 2-6 2-2 6-2-6-6-2 6-2Z" fill="#f49760"/>
+    <circle cx="211" cy="18" r="3" fill="#749dbf"/>
+  </g>
+</svg>
