@@ -1,120 +1,25 @@
-<img src="./assets/boot.svg" width="960" alt="Vivek Biswal, Signal Room. A pixel railway junction lights up beside the boot command.">
+<img src="./assets/telemetry.svg" width="100%" alt="Vivek Biswal, software developer. A train crosses a mountain landscape drawn from my GitHub contributions.">
 
-[Projects](#projects) · [Activity](#contribution-scan) · [Learning](#learning-log) · [Side quest](#side-quest)
-
-## Terminal
-
-`vivek@signal-room:~$ whoami`
-
-I’m **Vivek Biswal**. I build web and mobile tools around complicated data, and I like making interfaces people can explore. On this console you’ll find a train tracker, a shared simulation, and a portfolio with a playable pixel world.
-
-## Projects
-
-<a href="https://github.com/Vivek-Biswal/SIH_ETA"><img src="./assets/etaernal.svg" width="960" alt="Open Etaernal, illustrated as a cyan rail junction."></a>
-
-**Etaernal** follows trains, explains station-specific arrival estimates, and gives passengers a web and Flutter interface backed by FastAPI. Its evaluated arrival-delay model is scoped to a three-train pilot. [Read the project](https://github.com/Vivek-Biswal/SIH_ETA)
-
-<a href="https://github.com/Vivek-Biswal/tactical-sim"><img src="./assets/chakravyuh.svg" width="960" alt="Open CHAKRAVYUH, illustrated as a lilac exercise map with interrupted signals."></a>
-
-**CHAKRAVYUH** is a shared decision-making trainer. Participants run simulated exercises with imperfect communications, then review the event and decision timeline. [Read the project](https://github.com/Vivek-Biswal/tactical-sim)
-
-<a href="https://github.com/Vivek-Biswal/portfolio"><img src="./assets/portfolio.svg" width="960" alt="Open VivekOS, illustrated as an amber pixel desktop and arcade."></a>
-
-**VivekOS** is the pixel desktop inside my portfolio. It’s where I experiment with explorable interfaces, 3D scenes, and playable side quests. [Explore the portfolio repo](https://github.com/Vivek-Biswal/portfolio) · [Original 3D base by Moncy Yohannan](https://github.com/MoncyDev/Portfolio-Website)
-
-## Stack
-
-<p><img src="./assets/stack.svg" width="960" alt=""></p>
-
-**Web** · React, Next.js, TypeScript  
-**Backend** · Python, FastAPI  
-**Mobile** · Flutter, Dart  
-**Data and identity** · Firebase Authentication, Cloud Firestore
-
-## Contribution scan
-
-<p><img src="./assets/telemetry.svg" width="960" alt="Contribution scan of the last 84 complete UTC days. Its text summary is below."></p>
-
-<!-- telemetry:start -->
-**30 active days** of 84 on the visitor-visible contribution graph · **123 contributions**  
-**17 owned public repositories** · **3 stars across owned non-fork repositories**
-
-*Daily snapshot refreshed 2026-12-14 UTC. [GitHub contribution calendar](https://github.com/users/Vivek-Biswal/contributions)*
-
-<details>
-<summary>Recent public activity</summary>
-
-- **2026-12-13** · [Closed issue `pulkitxm/pulkit.page#126`](https://github.com/pulkitxm/pulkit.page/issues/126)
-
-The public feed covers up to 30 days and can lag behind GitHub activity.
-
-</details>
-
-<!-- telemetry:end -->
-
-<details>
-<summary>Open-source contribution log</summary>
-
-I opened [a pull request in Fundamental-of-C-languange](https://github.com/harshitsanwal/Fundamental-of-C-languange/pull/1) while learning the contribution workflow. It was open on 29 November 2026. [Browse my public pull requests](https://github.com/search?q=is%3Apr+is%3Apublic+author%3AVivek-Biswal&type=pullrequests)
-
-</details>
-
-## Learning log
-
-My public learning trail includes [C fundamentals](https://github.com/Vivek-Biswal/Fundamental-of-C-languange) and learning to contribute to someone else’s codebase. **Google Summer of Code** is a goal. My next step is to find a project I can keep contributing to and get to know its code and community.
-
-## Side quest
-
-<details>
-<summary>Intercept the packet at Platform 404</summary>
-
-An imaginary train is approaching Junction 04. The green lamp wants a current arrival event for this train at this stop. Open a channel to inspect its packet.
-
-<details>
-<summary>Channel A · Scheduled timetable</summary>
-
-`[18:40] Train 04 is due at Junction 04.`
-
-The timetable gives a planned time. Another channel may have observed an arrival.
-
-</details>
-
-<details>
-<summary>Channel B · Station receiver</summary>
-
-`[18:47] Train 04 arrived at Junction 04. Source: station receiver.`
-
-The train and stop both match. Look for the station’s call sign next.
-
-<details>
-<summary>Call sign · JUNCTION-04</summary>
-
-**Packet recovered.** The sign-off rail carries the last cyan pixel to its destination. Follow it to [the end of the console](#contact).
-
-</details>
-
-<details>
-<summary>Call sign · EXPRESS-04</summary>
-
-That identifies the train. Try the identifier for the stop that reported the arrival.
-
-</details>
-
-</details>
-
-<details>
-<summary>Channel C · Map position</summary>
-
-`[18:47] Marker 07 passed Junction 04.`
-
-The position belongs to a different train. Check the other receivers.
-
-</details>
-
-</details>
-
-## Contact
+I build web and mobile apps with **TypeScript**, **Python**, and **Flutter**.
 
 [Portfolio](https://vivekbiswal.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/vivek-biswal) · [X](https://x.com/vivekbiswal2006)
 
-<img src="./assets/signoff.svg" width="960" alt="End of transmission. A cyan data packet arrives at the last stop.">
+### Selected work
+
+**[Etaernal](https://github.com/Vivek-Biswal/SIH_ETA#application-gallery)** explains when a train should reach your stop and why. In a three-train pilot, the model [cut average absolute error by 18.8%](https://github.com/Vivek-Biswal/SIH_ETA#measured-historical-results) across 229 past journeys.
+
+**[SportAssess](https://github.com/Vivek-Biswal/SportAssess/tree/main/sportscv/app/assessments)** counts push-ups from video and [estimates jump height](https://github.com/Vivek-Biswal/SportAssess/blob/main/sportscv/app/assessments/vertical_jump.py#L284-L296) by timing the gap between takeoff and landing.
+
+**[VivekOS](https://vivekbiswal.vercel.app/3d/)** is the playable version of my portfolio. Explore a pixel desktop, walk into the studio, and try one of [seven arcade games](https://github.com/Vivek-Biswal/portfolio/blob/main/src/two/arcade-world.js#L2-L10).
+
+<details>
+<summary>How the mountains change each day</summary>
+
+I use [Python and GitHub Actions](https://github.com/Vivek-Biswal/Vivek-Biswal/blob/main/scripts/refresh-profile.py) to turn 12 weeks of contributions into three mountain ridges. Each ridge covers four weeks, with the oldest in the distance. Busier days lift the peaks higher.
+
+<!-- telemetry:start -->
+21 Sep 2026 – 13 Dec 2026 UTC · **123 contributions** · **30 active days**
+
+<!-- telemetry:end -->
+
+</details>
